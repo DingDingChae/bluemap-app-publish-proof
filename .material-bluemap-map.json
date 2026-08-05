@@ -1,0 +1,9 @@
+{
+  "tool": "material-bluemap",
+  "version": 1,
+  "renderId": "issue44staging",
+  "maps": [
+    "test_issue44_staging"
+  ],
+  "publishedAt": "2026-08-05T11:48:42.909Z"
+}
